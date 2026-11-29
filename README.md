@@ -13,7 +13,7 @@ A Streamlit app that searches TMDB and reranks movie results using configurable 
 
 - Search movies through the TMDB API.
 - Adjust rating, recency, runtime, genre, and keyword weights.
-- Filter results by genre, keywords, runtime, and minimum vote count.
+- Set query genres, keywords, and target runtime for scoring; filter results by minimum vote count.
 - View reranked results, factor contributions, and per-movie score breakdowns.
 
 ## Project structure
